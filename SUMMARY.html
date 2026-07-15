@@ -1,0 +1,8 @@
+<h1>Plivo TTS Voice Cloning Track</h1>
+<p><strong>Naive Baseline (1 Sentence):</strong> 0.6205</p>
+<p><strong>My Final Score (5-Sentence Eval + Clipping Penalty):</strong> 0.6472</p>
+
+<p><strong>Approach:</strong> 
+Built a multi-voice stochastic hill-climbing search to find the optimal convex combination of the top stock voices. I prioritized clean audio over raw math by baking an acoustic penalty directly into the fitness function, and manually picking the iteration that sounded the most natural to a human ear.</p>
+
+<p>Files included: <code>voice.pt</code>, my custom search script, and the raw terminal run logs.</p>
